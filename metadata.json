@@ -1,0 +1,7 @@
+{
+  "name": "ZenCampus",
+  "description": "A comprehensive mental health support platform for college students featuring AI-powered emotional support, mood tracking, and mindfulness exercises.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
